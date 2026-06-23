@@ -1,16 +1,21 @@
-import { DarkTheme, DefaultTheme, ThemeProvider } from '@react-navigation/native';
-import React from 'react';
-import { useColorScheme } from 'react-native';
+import {Drawer} from "expo-router/drawer";
+import React from "react";
+import {ThemedDrawer} from "@/components/ThemedDrawer";
 
-import { AnimatedSplashOverlay } from '@/components/animated-icon';
-import AppTabs from '@/components/app-tabs';
+export default function RootLayout() {
 
-export default function TabLayout() {
-  const colorScheme = useColorScheme();
-  return (
-    <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
-      <AnimatedSplashOverlay />
-      <AppTabs />
-    </ThemeProvider>
-  );
+    return (
+          <Drawer
+              drawerContent={(props) => <ThemedDrawer {...props} />}
+              screenOptions={{
+                  drawerPosition:'right',
+                  drawerActiveBackgroundColor: '#800c0c',
+                  drawerActiveTintColor: '#dda52d',
+                  drawerInactiveTintColor: '#808080',
+              }}
+          >
+              <Drawer.Screen name='(u-search)' options={{title: 'Search Units by Name', headerShown: false}} ></Drawer.Screen>
+              <Drawer.Screen name='(ab-search)' options={{title: 'Search Units by Abilities', headerShown: false}} ></Drawer.Screen>
+          </Drawer>
+    );
 }
