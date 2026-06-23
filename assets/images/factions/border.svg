@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="87.398384mm"
+   height="16.827744mm"
+   viewBox="0 0 330.32502 63.600995"
+   version="1.1"
+   id="svg5"
+   xml:space="preserve"
+   inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
+   sodipodi:docname="border.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:lockguides="true"
+     inkscape:zoom="2.56"
+     inkscape:cx="200.97656"
+     inkscape:cy="128.90625"
+     inkscape:window-width="2560"
+     inkscape:window-height="1369"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" /><defs
+     id="defs2"><radialGradient
+       id="SVGID_00000122681282048975404720000013254749449200801166_"
+       cx="398.03879"
+       cy="421.69171"
+       r="366.4501"
+       gradientTransform="matrix(0.994,0,0,1.2543,-392.47941,-541.0002)"
+       gradientUnits="userSpaceOnUse">
+		<stop
+   offset="0"
+   style="stop-color:#7a7a7a;stop-opacity:1;"
+   id="stop3219" />
+		<stop
+   offset="1"
+   style="stop-color:#cbcbcb;stop-opacity:1;"
+   id="stop3221" />
+	</radialGradient></defs><g
+     inkscape:label="Слой 1"
+     inkscape:groupmode="layer"
+     id="layer1"><path
+       d="m 4.226,0 h 122.775 l 4.228,5.334 h 3.244 L 130.246,0 h 3.244 l 4.227,5.334 h 3.244 L 136.734,0 h 3.244 l 4.228,5.334 h 3.244 L 143.222,0 h 3.244 l 4.227,5.334 h 3.244 L 149.71,0 h 3.244 l 4.227,5.334 h 3.244 L 156.198,0 h 3.244 l 4.227,5.334 h 3.244 L 162.686,0 h 3.245 l 4.227,5.334 h 3.244 L 169.87,0.878 h 3.244 l 3.532,4.456 h 3.244 l -2.575,-3.25 h 3.245 l 2.575,3.25 h 147.19001 v 51.166 1.768 0.41 l -2.648,3.288 H 272.658 l -2.932,-3.698 h -10.347 l -4.227,5.333 H 7.846 L 0,53.701 V 5.333 Z M 1.401,7.102 v 45.867 l 2.798,3.532 h 264.127 60.59901 V 7.102 Z m 7.026,54.732 h 130.176 l 2.825,-3.565 H 5.602 Z m 131.575,0 h 17.483 l 2.825,-3.565 h -17.483 z m -38.751,-56.5 h 27.994 L 126.42,1.769 H 104.076 Z M 328.65801,58.269 H 271.71 l 1.529,1.93 h 53.86501 z M 3.503,9.755 H 326.82201 V 53.847 H 5.228 L 3.504,51.869 V 9.755 Z m 0.701,0.884 v 40.84 l 1.294,1.485 H 326.12101 V 10.639 Z"
+       style="clip-rule:evenodd;fill:url(#SVGID_00000122681282048975404720000013254749449200801166_);fill-rule:evenodd;stroke-width:1.00158;stroke-dasharray:none"
+       id="path26081"
+       inkscape:export-filename="border.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" /></g></svg>
